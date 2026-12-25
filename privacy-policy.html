@@ -36,7 +36,8 @@
 
 <h2>2. 접근하는 기기 권한과 목적</h2>
 <ul>
-  <li><strong>사진/미디어 라이브러리 접근</strong>: 기록에 사진을 첨부하거나, 기록 카드를 이미지로 갤러리에 저장할 때만 사용됩니다. 첨부하려고 선택한 사진은 앱 내부 저장소로 복사되어 로컬에서만 참조되며, 어디로도 업로드되지 않습니다.</li>
+  <li><strong>갤러리 사진 첨부</strong>: 기기의 사진 선택 화면을 사용하므로 사진 라이브러리 접근 권한을 요청하지 않으며, 앱은 사용자가 직접 고른 사진만 전달받습니다. 고른 사진은 앱 내부 저장소로 복사되어 로컬에서만 참조되며, 어디로도 업로드되지 않습니다.</li>
+  <li><strong>저장 공간/사진 저장 권한</strong>: 기록 카드를 이미지로 갤러리에 저장할 때만 사용됩니다. 기기의 운영체제 버전에 따라 권한을 묻지 않고 저장될 수 있습니다.</li>
   <li><strong>카메라</strong>: 기록에 첨부할 사진을 직접 촬영할 때만 사용합니다. 촬영한 사진은 앱 내부 저장소에만 저장되며, 어디로도 업로드되지 않습니다. 카메라 권한을 허용하지 않아도 갤러리에서 사진을 선택하는 등 다른 기능은 그대로 사용할 수 있습니다.</li>
   <li><strong>알림(알람)</strong>: 타이머 종료를 알리기 위한 기기 내 로컬 알림입니다. 원격 서버가 보내는 푸시 알림이 아니라, 앱이 기기 안에서 직접 예약하는 알람입니다.</li>
 </ul>
@@ -73,7 +74,8 @@
 
 <h2>2. Device Permissions and Their Purpose</h2>
 <ul>
-  <li><strong>Photo / media library access</strong>: used only when you attach a photo to a record or save a record card to your gallery as an image. A photo you select to attach is copied into the App's local storage and referenced locally; it is never uploaded anywhere.</li>
+  <li><strong>Attaching photos from your gallery</strong>: the App uses your device's photo picker, so it does not request access to your photo library and receives only the photos you choose. A chosen photo is copied into the App's local storage and referenced locally; it is never uploaded anywhere.</li>
+  <li><strong>Storage / save-to-photos permission</strong>: used only when you save a record card to your gallery as an image. Depending on your operating system version, the image may be saved without asking for permission.</li>
   <li><strong>Camera</strong>: used only when you take a photo to attach to a record. Photos you take are saved only in the App's local storage and are never uploaded anywhere. If you don't allow camera access, you can still choose photos from your gallery and use the rest of the App.</li>
   <li><strong>Notifications</strong>: used to alert you when a timer finishes. These are local notifications scheduled directly on your device, not remote push notifications sent from a server.</li>
 </ul>
